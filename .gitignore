@@ -19,6 +19,9 @@
 .DS_Store
 *.pem
 .bolt
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
 
 # debug
 npm-debug.log*
